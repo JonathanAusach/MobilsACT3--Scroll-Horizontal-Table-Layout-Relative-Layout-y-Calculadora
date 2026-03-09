@@ -1,0 +1,264 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent">
+
+    <Button
+        android:id="@+id/ReturnAct14"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginStart="25dp"
+        android:layout_marginTop="22dp"
+        android:text="Return"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent" />
+
+    <TextView
+        android:id="@+id/textView5"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="36dp"
+        android:layout_marginEnd="68dp"
+        android:scaleX="2"
+        android:scaleY="2"
+        android:text="Act 14"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintTop_toTopOf="parent" />
+
+    <RelativeLayout
+        android:layout_width="413dp"
+        android:layout_height="604dp"
+        android:layout_marginTop="14dp"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@+id/ReturnAct14">
+
+        <Button
+            android:id="@+id/CaracterComa"
+            android:layout_width="wrap_content"
+            android:layout_height="74dp"
+            android:layout_below="@id/number2"
+            android:layout_marginLeft="10dp"
+            android:layout_marginTop="20dp"
+            android:layout_toRightOf="@id/number0"
+            android:backgroundTint="#90071540"
+            android:text=","
+            android:textColor="#07E0F4" />
+
+        <Button
+            android:id="@+id/CaracterIgual"
+            android:layout_width="wrap_content"
+            android:layout_height="74dp"
+            android:layout_below="@id/number2"
+            android:layout_marginLeft="10dp"
+            android:layout_marginTop="20dp"
+            android:layout_toRightOf="@id/CaracterComa"
+            android:backgroundTint="#4806F312"
+            android:text="="
+            android:textColor="#090909" />
+
+        <Button
+            android:id="@+id/CaracterSuma"
+            android:layout_width="wrap_content"
+            android:layout_height="74dp"
+            android:layout_below="@id/ResetValors"
+            android:layout_marginLeft="10dp"
+            android:layout_marginTop="34dp"
+            android:layout_toRightOf="@id/CaracterResta"
+            android:backgroundTint="#75070707"
+            android:text="+"
+            android:textColor="#ED09EA" />
+
+        <TextView
+            android:id="@+id/MyTextCalc"
+            android:layout_width="379dp"
+            android:layout_height="62dp"
+            android:layout_alignParentLeft="true"
+            android:layout_alignParentTop="true"
+            android:layout_alignParentRight="true"
+            android:layout_marginLeft="34dp"
+            android:textSize="30sp" />
+
+        <Button
+            android:id="@+id/ResetValors"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_below="@id/MyTextCalc"
+            android:layout_marginTop="13dp"
+            android:backgroundTint="#8B070707"
+            android:text="C"
+            android:textColor="#FB0404" />
+
+        <ImageButton
+            android:id="@+id/DeleteCaracter"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_below="@id/MyTextCalc"
+            android:layout_alignParentRight="true"
+            android:layout_marginTop="13dp"
+            android:layout_marginRight="0dp"
+            android:backgroundTint="#8B070707"
+            app:srcCompat="@android:drawable/ic_input_delete" />
+
+        <Button
+            android:id="@+id/CaracterDivison"
+            android:layout_width="wrap_content"
+            android:layout_height="74dp"
+            android:layout_below="@id/ResetValors"
+            android:layout_alignParentLeft="true"
+            android:layout_marginLeft="18dp"
+            android:layout_marginTop="34dp"
+            android:backgroundTint="#75070707"
+            android:text="/"
+            android:textColor="#ED09EA" />
+
+        <Button
+            android:id="@+id/CaracterMulti"
+            android:layout_width="wrap_content"
+            android:layout_height="74dp"
+            android:layout_below="@id/ResetValors"
+            android:layout_marginLeft="10dp"
+            android:layout_marginTop="34dp"
+            android:layout_toRightOf="@id/CaracterDivison"
+            android:backgroundTint="#75070707"
+            android:text="x"
+            android:textColor="#ED09EA" />
+
+        <Button
+            android:id="@+id/CaracterResta"
+            android:layout_width="wrap_content"
+            android:layout_height="74dp"
+            android:layout_below="@id/ResetValors"
+            android:layout_marginLeft="10dp"
+            android:layout_marginTop="34dp"
+            android:layout_toRightOf="@id/CaracterMulti"
+            android:backgroundTint="#75070707"
+            android:text="-"
+            android:textColor="#ED09EA" />
+
+        <Button
+            android:id="@+id/number9"
+            android:layout_width="wrap_content"
+            android:layout_height="74dp"
+            android:layout_below="@id/CaracterDivison"
+            android:layout_marginLeft="10dp"
+            android:layout_marginTop="20dp"
+            android:layout_toRightOf="@id/Number8"
+            android:backgroundTint="#90071540"
+            android:text="9"
+            android:textColor="#07E0F4" />
+
+        <Button
+            android:id="@+id/Number8"
+            android:layout_width="wrap_content"
+            android:layout_height="74dp"
+            android:layout_below="@id/CaracterDivison"
+            android:layout_marginLeft="10dp"
+            android:layout_marginTop="20dp"
+            android:layout_toRightOf="@id/Number7"
+            android:backgroundTint="#90071540"
+            android:text="8"
+            android:textColor="#07E0F4" />
+
+        <Button
+            android:id="@+id/Number7"
+            android:layout_width="wrap_content"
+            android:layout_height="74dp"
+            android:layout_below="@id/CaracterDivison"
+            android:layout_alignParentLeft="true"
+            android:layout_marginLeft="60dp"
+            android:layout_marginTop="20dp"
+            android:backgroundTint="#90071540"
+            android:text="7"
+            android:textColor="#07E0F4" />
+
+        <Button
+            android:id="@+id/number6"
+            android:layout_width="wrap_content"
+            android:layout_height="74dp"
+            android:layout_below="@id/Number8"
+            android:layout_marginLeft="10dp"
+            android:layout_marginTop="20dp"
+            android:layout_toRightOf="@id/number5"
+            android:backgroundTint="#90071540"
+            android:text="6"
+            android:textColor="#07E0F4" />
+
+        <Button
+            android:id="@+id/number5"
+            android:layout_width="wrap_content"
+            android:layout_height="74dp"
+            android:layout_below="@id/Number8"
+            android:layout_marginLeft="10dp"
+            android:layout_marginTop="20dp"
+            android:layout_toRightOf="@id/number4"
+            android:backgroundTint="#90071540"
+            android:text="5"
+            android:textColor="#07E0F4" />
+
+        <Button
+            android:id="@+id/number4"
+            android:layout_width="wrap_content"
+            android:layout_height="74dp"
+            android:layout_below="@id/Number7"
+            android:layout_alignParentLeft="true"
+            android:layout_marginLeft="60dp"
+            android:layout_marginTop="20dp"
+            android:backgroundTint="#90071540"
+            android:text="4"
+            android:textColor="#07E0F4" />
+
+        <Button
+            android:id="@+id/number3"
+            android:layout_width="wrap_content"
+            android:layout_height="74dp"
+            android:layout_below="@id/number5"
+            android:layout_marginLeft="10dp"
+            android:layout_marginTop="20dp"
+            android:layout_toRightOf="@id/number2"
+            android:backgroundTint="#90071540"
+            android:text="3"
+            android:textColor="#07E0F4" />
+
+        <Button
+            android:id="@+id/number2"
+            android:layout_width="wrap_content"
+            android:layout_height="74dp"
+            android:layout_below="@id/number5"
+            android:layout_marginLeft="10dp"
+            android:layout_marginTop="20dp"
+            android:layout_toRightOf="@id/number1"
+            android:backgroundTint="#90071540"
+            android:text="2"
+            android:textColor="#07E0F4" />
+
+        <Button
+            android:id="@+id/number1"
+            android:layout_width="wrap_content"
+            android:layout_height="74dp"
+            android:layout_below="@id/number5"
+            android:layout_alignParentLeft="true"
+            android:layout_marginLeft="60dp"
+            android:layout_marginTop="20dp"
+            android:backgroundTint="#90071540"
+
+            android:text="1"
+            android:textColor="#07E0F4" />
+
+        <Button
+            android:id="@+id/number0"
+            android:layout_width="wrap_content"
+            android:layout_height="74dp"
+            android:layout_below="@id/number2"
+            android:layout_alignParentLeft="true"
+            android:layout_marginLeft="60dp"
+            android:layout_marginTop="20dp"
+            android:backgroundTint="#90071540"
+            android:text="0"
+            android:textColor="#07E0F4" />
+
+    </RelativeLayout>
+</androidx.constraintlayout.widget.ConstraintLayout>
